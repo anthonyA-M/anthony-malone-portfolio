@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Anthony Malone — Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="site-bg"></div>
+  <main class="container">
+    <header class="glass header">
+      <h1>Anthony Malone</h1>
+      <nav class="nav">
+        <button data-target="home" class="tab active">Home</button>
+        <button data-target="gallery" class="tab">n8n Gallery</button>
+        <button data-target="resume" class="tab">Resume</button>
+      </nav>
+    </header>
+
+    <section id="home" class="panel glass active">
+      <h2>Hi — I'm Anthony</h2>
+      <p class="lead">I build automation and AI-driven systems, design workflows with n8n, and develop code projects combining reliability with creative automation.</p>
+      <p>Connect with me on <a href="https://www.linkedin.com/in/anthony-malone-4jk" target="_blank" rel="noopener">LinkedIn</a>.</p>
+    </section>
+
+    <section id="gallery" class="panel glass">
+      <h2>n8n Systems</h2>
+      <p class="muted">Place your n8n screenshots in <strong>assets/images/</strong>. They'll appear below.</p>
+      <div id="galleryGrid" class="grid">
+        <!-- Add images to assets/images and they'll show here -->
+        <div class="placeholder">Add images to <strong>assets/images/</strong></div>
+      </div>
+    </section>
+
+    <section id="resume" class="panel glass">
+      <h2>Resume</h2>
+      <p class="muted">Place your resume PDF at <strong>assets/Anthony_Malone_Resume.pdf</strong>.</p>
+      <div class="pdfwrap">
+        <iframe id="resumeFrame" src="assets/Anthony_Malone_Resume.pdf" title="Resume" frameborder="0"></iframe>
+      </div>
+      <p><a id="downloadLink" href="assets/Anthony_Malone_Resume.pdf" download>Download resume (PDF)</a></p>
+    </section>
+
+    <footer class="glass footer">© Anthony Malone</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

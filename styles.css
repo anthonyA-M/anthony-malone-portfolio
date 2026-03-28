@@ -1,0 +1,34 @@
+:root{
+  --navy-1: #04233c;
+  --navy-2: #073b60;
+  --white: #ffffff;
+  --glass-alpha: 0.14;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,Segoe UI,Roboto,Helvetica,Arial,sans-serif}
+body{
+  background: linear-gradient(180deg,var(--navy-1) 0%, var(--navy-2) 100%);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.site-bg{position:fixed;inset:0;background: radial-gradient(ellipse at 10% 10%, rgba(255,255,255,0.03), transparent 15%), radial-gradient(ellipse at 90% 90%, rgba(255,255,255,0.02), transparent 15%);pointer-events:none}
+.container{max-width:1000px;margin:48px auto;padding:24px;display:flex;flex-direction:column;gap:18px}
+.glass{background:rgba(255,255,255,var(--glass-alpha));border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-radius:14px;padding:18px}
+.header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px}
+.header h1{margin:0;font-size:20px}
+.nav{display:flex;gap:8px}
+.tab{background:transparent;border:0;color:var(--white);padding:8px 12px;border-radius:10px;cursor:pointer;opacity:0.9}
+.tab.active{background:rgba(255,255,255,0.06);box-shadow:0 6px 18px rgba(2,6,23,0.4)}
+.panel{min-height:300px;padding:28px}
+.panel h2{margin-top:0}
+.lead{font-size:1.05rem;line-height:1.5;color:rgba(255,255,255,0.95)}
+.muted{color:rgba(255,255,255,0.75)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+.grid img{width:100%;height:160px;object-fit:cover;border-radius:10px;border:1px solid rgba(255,255,255,0.06)}
+.placeholder{padding:36px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));text-align:center;color:rgba(255,255,255,0.6)}
+.pdfwrap{height:600px;border-radius:8px;overflow:hidden;border:1px solid rgba(255,255,255,0.06);margin-top:12px}
+.pdfwrap iframe{width:100%;height:100%;display:block}
+.footer{padding:12px;text-align:center;color:rgba(255,255,255,0.65)}
+
+@media (max-width:600px){.container{margin:16px;padding:12px}.panel{padding:18px}}
